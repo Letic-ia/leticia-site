@@ -108,5 +108,6 @@ L'opérateur suit l'échange en direct et active les déclencheurs au bon moment
 :::tip
 En cas de souci provider (IA ou voix indisponible), l'opérateur voit l'erreur
 dans la salle ; le joueur, lui, ne doit jamais rester bloqué. Vérifiez d'abord
-la connexion depuis **Paramètres → Tester**.
+la connexion depuis **Paramètres → Connexions**, avec le bouton **Tester** de
+la carte du serveur concerné.
 :::
