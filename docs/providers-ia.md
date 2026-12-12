@@ -260,7 +260,8 @@ remplacez `localhost` par `host.docker.internal` dans l'URL de base.
 Le ressenti de conversation dépend surtout de la vitesse du **LLM** et du
 **TTS**. Un petit modèle local rapide, ou un modèle cloud léger, donne une
 réponse quasi immédiate ; un gros modèle local sur CPU sera plus lent. Ajustez
-aussi le nombre de tokens et la taille d'historique dans **Paramètres → IA**.
+aussi le nombre de tokens et la taille d'historique dans **Paramètres →
+Comportement**.
 
 Avec **Gemini 2.5 ou 3**, vérifiez surtout que le réglage **Réflexion du modèle
 (thinking)** est **désactivé** (c'est le défaut) : ces modèles raisonnent avant
