@@ -34,6 +34,9 @@ qui lui permet de savoir quelles versions tournent, de vous prévenir avant une
 | Le nombre de salles, la version, le système | Savoir ce qui tourne, pour le support |
 | Le nombre de parties jouées par jour | Comprendre l'usage réel du produit |
 
+En retour, l'éditeur peut joindre la **liste des licences retirées** (voir plus
+bas). C'est la seule chose qui redescend.
+
 ### Ce qui ne part jamais
 
 - **Votre clé de licence elle-même.** Seule son empreinte est envoyée : une
@@ -47,6 +50,24 @@ qui lui permet de savoir quelles versions tournent, de vous prévenir avant une
 Du nombre de parties par jour, pas une partie en détail. Les trente derniers
 jours sont renvoyés à chaque fois, pour qu'une coupure de réseau d'une semaine
 ne laisse pas de trou.
+
+## Si votre licence est révoquée
+
+L'éditeur peut retirer une licence, par exemple après un impayé ou si une clé
+a été diffusée. Leticia l'apprend au contact quotidien et l'indique sur la
+page **Administration**, avec la date et le motif quand il y en a un.
+
+Deux choses méritent d'être dites, parce qu'elles vous protègent :
+
+- **La décision est signée par l'éditeur**, et votre installation la vérifie
+  elle-même, hors ligne, avec la même clé qui valide votre licence. Un serveur
+  piraté ne peut donc pas couper votre salle : il ne sait pas fabriquer une
+  révocation.
+- **Rien ne s'arrête en pleine partie.** La licence est contrôlée au démarrage
+  d'une partie, jamais pendant.
+
+Si une révocation vous paraît injustifiée, appelez l'éditeur : elle se lève du
+même geste qu'elle a été posée.
 
 ## Si le contact ne passe plus
 
